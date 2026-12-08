@@ -18,7 +18,7 @@
 
 - 💻 **Full-stack developer** based in Besançon, France: a **Symfony** or Node back end, a **React / Next.js** or Vue front end, shipped with **Docker**
 - 🎓 **Master's degree in Web Engineering** from ESGI, completed in September 2026
-- 🏢 **Two years as a work-study developer** at Confluent Digital, shipping SaaS tools for small businesses
+- 🤖 **Since 2023, specializing in automation**, designing and developing automated solutions.
 - 🎯 I like projects with a reason to exist, and interfaces where something happens
 - 📫 **Open to a full-time role**: [pro@leoderoin.fr](mailto:pro@leoderoin.fr)
 
