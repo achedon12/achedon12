@@ -20,7 +20,7 @@
 - 🎓 **Master's degree in Web Engineering** from ESGI, completed in September 2026
 - 🤖 **Since 2023, specializing in automation**, designing and developing automated solutions.
 - 🎯 I like projects with a reason to exist, and interfaces where something happens
-- 📫 **Open to a full-time role**: [pro@leoderoin.fr](mailto:pro@leoderoin.fr)
+- 📫 **Need to contact me**: [pro@leoderoin.fr](mailto:pro@leoderoin.fr)
 
 ## Stack
 
